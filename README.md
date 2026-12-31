@@ -2,6 +2,8 @@
 
 A visual packet routing and movement simulator built with React and Vite. Visualize how data packets move through networks, understand routing algorithms, and explore network topology in real-time.
 
+![Packet Movement preview](./preview.png)
+
 ## Overview
 
 Packet Movement is an interactive educational tool that visualizes the movement of data packets through computer networks. It demonstrates fundamental networking concepts including packet routing, network topology, and data transmission paths with smooth animations and interactive visualization.
